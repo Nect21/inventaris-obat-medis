@@ -1,0 +1,2 @@
+-   [x] Remove blue border from active nav-links in nav-link.blade.php and increase font size
+-   [x] Remove blue border from active responsive nav-links in responsive-nav-link.blade.php and increase font size
