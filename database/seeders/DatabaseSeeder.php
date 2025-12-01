@@ -17,22 +17,22 @@ class DatabaseSeeder extends Seeder
         // 1. BUAT USERS
         echo "Creating users...\n";
         User::create([
-            'name' => 'Administrator',
-            'email' => 'admin@inventaris.com',
+            'name' => 'Bimasena Adha Duanda',
+            'email' => 'bima@inventaris.com',
             'password' => Hash::make('admin123'),
             'role' => 'admin'
         ]);
 
         User::create([
-            'name' => 'Petugas Apotek 1',
-            'email' => 'petugas@inventaris.com',
+            'name' => 'Andrean Fahrizi',
+            'email' => 'andre@inventaris.com',
             'password' => Hash::make('petugas123'),
             'role' => 'petugas'
         ]);
 
         User::create([
-            'name' => 'Petugas Apotek 2',
-            'email' => 'petugas2@inventaris.com',
+            'name' => 'Rizky Maulana Fauzy',
+            'email' => 'rizky@inventaris.com',
             'password' => Hash::make('petugas123'),
             'role' => 'petugas'
         ]);
